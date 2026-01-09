@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>آدم الهكر</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: monospace;
+      background: black;
+      color: #00ff00;
+      text-align: center;
+      direction: rtl;
+    }
+
+    #popup {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.9);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .popup-box {
+      border: 1px solid #00ff00;
+      padding: 25px;
+      width: 80%;
+      max-width: 300px;
+    }
+
+    #site {
+      display: none;
+      padding-top: 50px;
+    }
+
+    .btn {
+      display: block;
+      margin: 15px auto;
+      padding: 12px;
+      width: 200px;
+      background: #00ff00;
+      color: black;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .whatsapp {
+      background: #25d366;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #00ff00;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<div id="popup">
+  <div class="popup-box">
+    <h2>آدم الهكر يرحب بكم</h2>
+    <p>موقع شخصي تقني</p>
+    <button onclick="enterSite()">دخول الموقع</button>
+  </div>
+</div>
+
+<div id="site">
+  <h1>WELCOME HACKER</h1>
+  <p>Adam Yasser | Ethical Hacker</p>
+
+  <a class="btn" href="myapp.apk" download>تحميل البرنامج</a>
+
+  <p style="font-size:12px;color:#aaa;">
+    التطبيق غير متوفر على Google Play – التثبيت على مسؤولية المستخدم
+  </p>
+
+  <a class="btn whatsapp"
+     href="https://wa.me/201096274677"
+     target="_blank">
+     تواصل واتساب
+  </a>
+</div>
+
+<script>
+  function enterSite() {
+    document.getElementById("popup").style.display = "none";
+    document.getElementById("site").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
